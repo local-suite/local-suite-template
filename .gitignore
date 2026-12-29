@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+public/assets/styles.css
+public/assets/lucide-icons.js
+public/assets/asset-manifest.json
+public/assets/fonts/

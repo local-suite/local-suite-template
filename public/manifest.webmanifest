@@ -1,0 +1,17 @@
+{
+  "name": "Tool Local Suite",
+  "short_name": "Tool Suite",
+  "description": "Private, self-hosted, offline-first utility suite.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f6f7",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

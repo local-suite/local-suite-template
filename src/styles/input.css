@@ -1,0 +1,22 @@
+@import "local-suite-ui/styles/base.css";
+
+/* App-specific accent overrides (change only these lines for a new tool) */
+@layer base {
+  :root {
+    --accent-rgb: 79 70 229;
+    --accent-hover-rgb: 67 56 202;
+    --accent-fg: #ffffff;
+
+    --header-bg: #4f46e5;
+    --header-border: #4338ca;
+  }
+
+  .dark {
+    --accent-rgb: 129 140 248;
+    --accent-hover-rgb: 165 180 252;
+    --accent-fg: #0c0c0e;
+
+    --header-bg: #3730a3;
+    --header-border: #312e81;
+  }
+}

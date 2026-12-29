@@ -1,0 +1,14 @@
+services:
+  app:
+    image: ghcr.io/amnyzix/local-suite-template:latest
+    container_name: local-suite-template
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    ports:
+      - "3030:3030"
+    environment:
+      - PORT=3030
+    labels:
+      - com.centurylinklabs.watchtower.enable=true
