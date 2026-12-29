@@ -18,7 +18,7 @@
     "express": "^4.21.2"
   },
   "devDependencies": {
-    "local-suite-ui": "https://github.com/Amnyzix/local-suite-ui/archive/refs/tags/v1.0.0.tar.gz",
+    "local-suite-ui": "https://github.com/local-suite/local-suite-ui/archive/refs/tags/v1.0.0.tar.gz",
     "lucide": "^0.469.0",
     "tailwindcss": "^3.4.17"
   }

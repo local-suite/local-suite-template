@@ -17,7 +17,7 @@ Starter template for building new Local Suite self-hosted tools sharing `local-s
 To update to a new design system release (for example `v1.1.0`), update the tag in `package.json`:
 
 ```json
-"local-suite-ui": "https://github.com/Amnyzix/local-suite-ui/archive/refs/tags/v1.1.0.tar.gz"
+"local-suite-ui": "https://github.com/local-suite/local-suite-ui/archive/refs/tags/v1.1.0.tar.gz"
 ```
 
 Then run `npm install` to regenerate `package-lock.json`, rebuild assets, and push.

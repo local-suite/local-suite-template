@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/amnyzix/local-suite-template:latest
+    image: ghcr.io/local-suite/local-suite-template:latest
     container_name: local-suite-template
     restart: unless-stopped
     read_only: true
